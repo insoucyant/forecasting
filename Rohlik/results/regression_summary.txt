@@ -1,0 +1,133 @@
+Selected features:
+sell_price_A
+margin_A
+sales_A
+log_sell_price_A
+log_margin_A
+sell_price_B
+margin_B
+sales_B
+log_sell_price_B
+log_margin_B
+log_sales_B
+sell_price_C
+margin_C
+sales_C
+log_sell_price_C
+log_margin_C
+log_sales_C
+sell_price_D
+margin_D
+sales_D
+log_sell_price_D
+log_margin_D
+log_sales_D
+sell_price_E
+margin_E
+sales_E
+log_sell_price_E
+log_margin_E
+log_sales_E
+dayofweek
+dayofmonth
+dayofyear
+month
+year
+
+Sklearn coefficients (top 50):
+log_margin_A       -170.506499
+log_sell_price_A    165.801897
+margin_B           -150.860657
+log_margin_B        148.724723
+sell_price_B        139.932992
+log_sell_price_B   -137.768518
+log_margin_D       -117.558783
+log_sell_price_D    110.919125
+margin_D             80.700147
+sell_price_D        -74.017472
+margin_A             66.515649
+sell_price_A        -62.065757
+log_margin_E        -34.776473
+log_sell_price_E     33.935423
+margin_C             28.908409
+sell_price_C        -28.529818
+margin_E             15.365293
+sell_price_E        -14.508387
+log_margin_C        -13.996147
+log_sell_price_C     13.583482
+dayofyear            -7.332987
+month                 7.309610
+dayofmonth            0.586706
+sales_A               0.414862
+log_sales_E           0.064128
+year                  0.056921
+sales_B               0.048299
+sales_E              -0.045974
+log_sales_B           0.038194
+log_sales_D           0.031869
+log_sales_C           0.023889
+sales_C              -0.007035
+sales_D               0.004634
+dayofweek            -0.003675
+
+Statsmodels OLS summary:
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            log_sales_A   R-squared:                       0.822
+Model:                            OLS   Adj. R-squared:                  0.813
+Method:                 Least Squares   F-statistic:                     97.69
+Date:                Wed, 10 Dec 2025   Prob (F-statistic):          4.69e-244
+Time:                        14:44:10   Log-Likelihood:                -177.51
+No. Observations:                 755   AIC:                             425.0
+Df Residuals:                     720   BIC:                             587.0
+Df Model:                          34                                         
+Covariance Type:            nonrobust                                         
+====================================================================================
+                       coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------
+const            -2560.3225   2888.236     -0.886      0.376   -8230.693    3110.049
+sell_price_A        -3.1724      4.437     -0.715      0.475     -11.884       5.540
+margin_A            11.6060     14.890      0.779      0.436     -17.628      40.840
+sales_A              0.0037      0.000     19.482      0.000       0.003       0.004
+log_sell_price_A   935.0991    180.153      5.191      0.000     581.410    1288.788
+log_margin_A      -990.5091    190.457     -5.201      0.000   -1364.427    -616.591
+sell_price_B        34.4267     12.040      2.859      0.004      10.789      58.065
+margin_B          -123.5885     42.596     -2.901      0.004    -207.215     -39.962
+sales_B              0.0003      0.000      1.665      0.096   -5.99e-05       0.001
+log_sell_price_B -1088.0477    349.304     -3.115      0.002   -1773.825    -402.271
+log_margin_B      1260.2133    402.265      3.133      0.002     470.460    2049.966
+log_sales_B          0.0355      0.036      0.977      0.329      -0.036       0.107
+sell_price_C        -3.7912      3.803     -0.997      0.319     -11.257       3.675
+margin_C            12.5467     12.793      0.981      0.327     -12.570      37.663
+sales_C             -0.0002      0.000     -0.643      0.521      -0.001       0.000
+log_sell_price_C    -4.1775     98.921     -0.042      0.966    -198.385     190.030
+log_margin_C         5.7796    108.491      0.053      0.958    -207.217     218.776
+log_sales_C          0.0407      0.036      1.118      0.264      -0.031       0.112
+sell_price_D       -40.6573     71.337     -0.570      0.569    -180.711      99.396
+margin_D           146.2359    249.265      0.587      0.558    -343.136     635.608
+sales_D              0.0003      0.003      0.110      0.912      -0.005       0.005
+log_sell_price_D  2457.6956   3098.594      0.793      0.428   -3625.663    8541.054
+log_margin_D     -2737.8980   3427.810     -0.799      0.425   -9467.595    3991.799
+log_sales_D          0.0402      0.033      1.202      0.230      -0.025       0.106
+sell_price_E        -0.4027      2.042     -0.197      0.844      -4.412       3.606
+margin_E             1.4538      6.859      0.212      0.832     -12.013      14.920
+sales_E             -0.0005      0.000     -1.155      0.248      -0.001       0.000
+log_sell_price_E   149.7998    281.595      0.532      0.595    -403.045     702.644
+log_margin_E      -157.4473    291.891     -0.539      0.590    -730.506     415.612
+log_sales_E          0.0851      0.034      2.504      0.013       0.018       0.152
+dayofweek           -0.0046      0.006     -0.788      0.431      -0.016       0.007
+dayofmonth           0.0768      0.024      3.267      0.001       0.031       0.123
+dayofyear           -0.0780      0.023     -3.321      0.001      -0.124      -0.032
+month                2.3757      0.716      3.317      0.001       0.970       3.782
+year                 0.0717      0.056      1.277      0.202      -0.039       0.182
+==============================================================================
+Omnibus:                      337.191   Durbin-Watson:                   1.210
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             3437.698
+Skew:                          -1.738   Prob(JB):                         0.00
+Kurtosis:                      12.859   Cond. No.                     9.79e+08
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 9.79e+08. This might indicate that there are
+strong multicollinearity or other numerical problems.

@@ -1,0 +1,2 @@
+Pairs with |corr| >= 0.8
+dayofyear	month	0.9967
